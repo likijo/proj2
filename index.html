@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Alchemy | Developer's Utility Hub</title>
+    <meta name="description"
+        content="A premium, privacy-first utility hub for text transformation, JSON formatting, and more. No API keys, 100% browser-based.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="dark-theme">
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>Alchemy</h1>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tool="transmuter">
+                    <span class="icon">🔄</span> Transmuter
+                </button>
+                <button class="nav-item" data-tool="refiner">
+                    <span class="icon">📦</span> Refiner
+                </button>
+                <button class="nav-item" data-tool="purifier">
+                    <span class="icon">🧹</span> Purifier
+                </button>
+                <button class="nav-item" data-tool="crypt">
+                    <span class="icon">🔐</span> Crypt
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="stats-panel">
+                    <div class="stat">
+                        <span class="stat-label">Words</span>
+                        <span id="word-count" class="stat-value">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Chars</span>
+                        <span id="char-count" class="stat-value">0</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="tool-header">
+                <h2 id="tool-title">The Transmuter</h2>
+                <p id="tool-description">Instant case conversion for your text.</p>
+            </header>
+
+            <section class="workspace">
+                <div class="editor-container">
+                    <textarea id="input-area" placeholder="Enter or paste your text here..."
+                        spellcheck="false"></textarea>
+                    <div class="actions-bar">
+                        <div id="tool-controls" class="controls-group">
+                            <!-- Tool specific buttons will be injected here -->
+                        </div>
+                        <button id="copy-btn" class="primary-btn">Copy Result</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js?v=1.1"></script>
+</body>
+
+</html>
